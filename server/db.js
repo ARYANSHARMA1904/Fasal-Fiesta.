@@ -1,9 +1,14 @@
-// SQLite storage (better-sqlite3): users, sessions and per-user analysis history.
+
 const Database = require('better-sqlite3');
 const path = require('path');
+
+
 const fs = require('fs');
 
 const dir = process.env.DATA_DIR || path.join(__dirname, '..', 'storage');
+
+
+
 fs.mkdirSync(dir, { recursive: true });
 const ANALYSES_SQL = `CREATE TABLE IF NOT EXISTS analyses (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -77,7 +82,7 @@ module.exports = {
     db.prepare(`DELETE FROM sessions WHERE expires_at <= datetime('now')`).run();
     db.prepare(`DELETE FROM users WHERE is_guest = 1 AND created_at < datetime('now','-7 days')`).run();
   },
-  // ---- analyses (always scoped to one user)
+  
   add(uid, type, summary, input, result, { demo = 0, hoursAgo = 0 } = {}) {
     return insA.run(uid, type, summary, JSON.stringify(input || {}), JSON.stringify(result), demo, `-${hoursAgo} hours`).lastInsertRowid;
   },
