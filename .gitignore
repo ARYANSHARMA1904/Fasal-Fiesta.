@@ -1,0 +1,7 @@
+node_modules/
+storage/
+build/
+.vscode/
+*.exe
+engine/fasalfiesta
+.DS_Store

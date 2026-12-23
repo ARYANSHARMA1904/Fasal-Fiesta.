@@ -1,0 +1,2126 @@
+[
+ {
+  "type": "yield",
+  "hoursAgo": 3,
+  "summary": "Rice · 4.02 t/ha · Organic Compost",
+  "input": {
+   "crop": "Rice",
+   "soil": "Clayey",
+   "temperature": 26,
+   "humidity": 70,
+   "moisture": 60,
+   "rainfall": 1100,
+   "N": 75,
+   "P": 35,
+   "K": 35
+  },
+  "result": {
+   "advice": "Nutrients are adequate. Maintain soil health with compost or farmyard manure.",
+   "alternatives": [
+    {
+     "name": "Organic Compost",
+     "probability": 0.78125
+    },
+    {
+     "name": "MOP (Potash)",
+     "probability": 0.09166666666666665
+    },
+    {
+     "name": "DAP",
+     "probability": 0.06666666666666667
+    }
+   ],
+   "confidence": 0.78125,
+   "crop": "Rice",
+   "explain": [
+    {
+     "current": 35,
+     "factor": "P",
+     "gain": 0.05335380927391231,
+     "gain_pct": 1.3258805199109787,
+     "ideal": 40
+    },
+    {
+     "current": 70,
+     "factor": "humidity",
+     "gain": 0.05044881191047246,
+     "gain_pct": 1.253689246841729,
+     "ideal": 65
+    },
+    {
+     "current": 35,
+     "factor": "K",
+     "gain": 0.035470797171380575,
+     "gain_pct": 0.8814748119258018,
+     "ideal": 40
+    },
+    {
+     "current": 75,
+     "factor": "N",
+     "gain": 0.0016086621361663944,
+     "gain_pct": 0.03997641065348068,
+     "ideal": 80
+    },
+    {
+     "current": 1100,
+     "factor": "rainfall",
+     "gain": 0.0006401934760731365,
+     "gain_pct": 0.01590926815631331,
+     "ideal": 1200
+    },
+    {
+     "current": 60,
+     "factor": "moisture",
+     "gain": 0,
+     "gain_pct": 0,
+     "ideal": 60
+    },
+    {
+     "current": "Clayey",
+     "factor": "soil",
+     "gain": 0,
+     "gain_pct": 0,
+     "ideal": "Clayey"
+    },
+    {
+     "current": 26,
+     "factor": "temperature",
+     "gain": -0.015542313837757504,
+     "gain_pct": -0.3862376732283587,
+     "ideal": 25
+    }
+   ],
+   "fertilizer": "Organic Compost",
+   "note": "Indicative estimate. Confirm with a soil test and your local agriculture officer.",
+   "nutrients": {
+    "current": [
+     75,
+     35,
+     35
+    ],
+    "ideal": [
+     80,
+     40,
+     40
+    ],
+    "labels": [
+     "N",
+     "P",
+     "K"
+    ]
+   },
+   "potential": 4.116228115766166,
+   "unit": "tonnes/hectare",
+   "yield": 4.024028445451069,
+   "yield_high": 4.556658686856639,
+   "yield_low": 3.5676387877792703
+  }
+ },
+ {
+  "type": "yield",
+  "hoursAgo": 16,
+  "summary": "Wheat · 2.96 t/ha · Urea",
+  "input": {
+   "crop": "Wheat",
+   "soil": "Loamy",
+   "temperature": 19,
+   "humidity": 55,
+   "moisture": 50,
+   "rainfall": 550,
+   "N": 100,
+   "P": 50,
+   "K": 35
+  },
+  "result": {
+   "advice": "Nitrogen is low. Apply urea in split doses (basal + top dressing).",
+   "alternatives": [
+    {
+     "name": "Urea",
+     "probability": 0.65625
+    },
+    {
+     "name": "DAP",
+     "probability": 0.2739583333333333
+    },
+    {
+     "name": "MOP (Potash)",
+     "probability": 0.042708333333333334
+    }
+   ],
+   "confidence": 0.65625,
+   "crop": "Wheat",
+   "explain": [
+    {
+     "current": 50,
+     "factor": "moisture",
+     "gain": 0.2827806672664308,
+     "gain_pct": 9.55844357670119,
+     "ideal": 60
+    },
+    {
+     "current": 55,
+     "factor": "humidity",
+     "gain": 0.1004502390052795,
+     "gain_pct": 3.395380423561556,
+     "ideal": 65
+    },
+    {
+     "current": 550,
+     "factor": "rainfall",
+     "gain": 0.07287613793955483,
+     "gain_pct": 2.4633312429623078,
+     "ideal": 600
+    },
+    {
+     "current": 35,
+     "factor": "K",
+     "gain": 0.05260631471962274,
+     "gain_pct": 1.7781784585434113,
+     "ideal": 40
+    },
+    {
+     "current": 100,
+     "factor": "N",
+     "gain": 0.047594087171737964,
+     "gain_pct": 1.6087570667871465,
+     "ideal": 120
+    },
+    {
+     "current": 19,
+     "factor": "temperature",
+     "gain": 0.04273071573383813,
+     "gain_pct": 1.444367252125923,
+     "ideal": 18
+    },
+    {
+     "current": "Loamy",
+     "factor": "soil",
+     "gain": 0,
+     "gain_pct": 0,
+     "ideal": "Loamy"
+    },
+    {
+     "current": 50,
+     "factor": "P",
+     "gain": -0.00043825809152986395,
+     "gain_pct": -0.014813831795559382,
+     "ideal": 60
+    }
+   ],
+   "fertilizer": "Urea",
+   "note": "Indicative estimate. Confirm with a soil test and your local agriculture officer.",
+   "nutrients": {
+    "current": [
+     100,
+     50,
+     35
+    ],
+    "ideal": [
+     120,
+     60,
+     40
+    ],
+    "labels": [
+     "N",
+     "P",
+     "K"
+    ]
+   },
+   "potential": 3.5726419383697734,
+   "unit": "tonnes/hectare",
+   "yield": 2.9584384214571475,
+   "yield_high": 3.5292613576908396,
+   "yield_low": 2.5184395891186995
+  }
+ },
+ {
+  "type": "yield",
+  "hoursAgo": 29,
+  "summary": "Mango · 8.10 t/ha · Urea",
+  "input": {
+   "crop": "Mango",
+   "soil": "Red",
+   "temperature": 27,
+   "humidity": 60,
+   "moisture": 50,
+   "rainfall": 950,
+   "N": 60,
+   "P": 40,
+   "K": 70
+  },
+  "result": {
+   "advice": "Nitrogen is low. Apply urea in split doses (basal + top dressing).",
+   "alternatives": [
+    {
+     "name": "Urea",
+     "probability": 0.7875
+    },
+    {
+     "name": "MOP (Potash)",
+     "probability": 0.1625
+    },
+    {
+     "name": "Urea + DAP",
+     "probability": 0.04375
+    }
+   ],
+   "confidence": 0.7875,
+   "crop": "Mango",
+   "explain": [
+    {
+     "current": 50,
+     "factor": "moisture",
+     "gain": 0.6812125067516472,
+     "gain_pct": 8.411823911149957,
+     "ideal": 60
+    },
+    {
+     "current": 60,
+     "factor": "N",
+     "gain": 0.24722903156319198,
+     "gain_pct": 3.0528609774803974,
+     "ideal": 100
+    },
+    {
+     "current": 950,
+     "factor": "rainfall",
+     "gain": 0.1358441258113423,
+     "gain_pct": 1.6774455171676854,
+     "ideal": 1000
+    },
+    {
+     "current": 70,
+     "factor": "K",
+     "gain": 0.08221710547719496,
+     "gain_pct": 1.0152423904494532,
+     "ideal": 100
+    },
+    {
+     "current": 40,
+     "factor": "P",
+     "gain": 0.07433423284825125,
+     "gain_pct": 0.9179022274144358,
+     "ideal": 50
+    },
+    {
+     "current": 60,
+     "factor": "humidity",
+     "gain": 0.026424556692573375,
+     "gain_pct": 0.32629864487964183,
+     "ideal": 65
+    },
+    {
+     "current": 27,
+     "factor": "temperature",
+     "gain": 0,
+     "gain_pct": 0,
+     "ideal": 27
+    },
+    {
+     "current": "Red",
+     "factor": "soil",
+     "gain": 0,
+     "gain_pct": 0,
+     "ideal": "Red"
+    }
+   ],
+   "fertilizer": "Urea",
+   "note": "Indicative estimate. Confirm with a soil test and your local agriculture officer.",
+   "nutrients": {
+    "current": [
+     60,
+     40,
+     70
+    ],
+    "ideal": [
+     100,
+     50,
+     100
+    ],
+    "labels": [
+     "N",
+     "P",
+     "K"
+    ]
+   },
+   "potential": 8.961400221148287,
+   "unit": "tonnes/hectare",
+   "yield": 8.09827350105003,
+   "yield_high": 9.598416833800275,
+   "yield_low": 6.947544289057501
+  }
+ },
+ {
+  "type": "yield",
+  "hoursAgo": 42,
+  "summary": "Maize · 4.57 t/ha · Urea",
+  "input": {
+   "crop": "Maize",
+   "soil": "Loamy",
+   "temperature": 25,
+   "humidity": 65,
+   "moisture": 55,
+   "rainfall": 750,
+   "N": 90,
+   "P": 45,
+   "K": 30
+  },
+  "result": {
+   "advice": "Nitrogen is low. Apply urea in split doses (basal + top dressing).",
+   "alternatives": [
+    {
+     "name": "Urea",
+     "probability": 0.3875
+    },
+    {
+     "name": "DAP",
+     "probability": 0.3104166666666667
+    },
+    {
+     "name": "MOP (Potash)",
+     "probability": 0.2770833333333333
+    }
+   ],
+   "confidence": 0.3875,
+   "crop": "Maize",
+   "explain": [
+    {
+     "current": 30,
+     "factor": "K",
+     "gain": 0.19587058782215827,
+     "gain_pct": 4.287493348520678,
+     "ideal": 40
+    },
+    {
+     "current": 55,
+     "factor": "moisture",
+     "gain": 0.1280756437182875,
+     "gain_pct": 2.8035014172124773,
+     "ideal": 60
+    },
+    {
+     "current": 90,
+     "factor": "N",
+     "gain": 0.06902168860517399,
+     "gain_pct": 1.5108446555898436,
+     "ideal": 120
+    },
+    {
+     "current": 45,
+     "factor": "P",
+     "gain": 0.043353967118479275,
+     "gain_pct": 0.9489931475635057,
+     "ideal": 60
+    },
+    {
+     "current": 750,
+     "factor": "rainfall",
+     "gain": 0.006607221879407987,
+     "gain_pct": 0.14462824753394302,
+     "ideal": 800
+    },
+    {
+     "current": 65,
+     "factor": "humidity",
+     "gain": 0,
+     "gain_pct": 0,
+     "ideal": 65
+    },
+    {
+     "current": "Loamy",
+     "factor": "soil",
+     "gain": 0,
+     "gain_pct": 0,
+     "ideal": "Loamy"
+    },
+    {
+     "current": 25,
+     "factor": "temperature",
+     "gain": -0.006816039555301856,
+     "gain_pct": -0.14919914511689922,
+     "ideal": 24
+    }
+   ],
+   "fertilizer": "Urea",
+   "note": "Indicative estimate. Confirm with a soil test and your local agriculture officer.",
+   "nutrients": {
+    "current": [
+     90,
+     45,
+     30
+    ],
+    "ideal": [
+     120,
+     60,
+     40
+    ],
+    "labels": [
+     "N",
+     "P",
+     "K"
+    ]
+   },
+   "potential": 5.065844993107371,
+   "unit": "tonnes/hectare",
+   "yield": 4.56841729888024,
+   "yield_high": 5.207669356897956,
+   "yield_low": 4.088835746843888
+  }
+ },
+ {
+  "type": "yield",
+  "hoursAgo": 55,
+  "summary": "Banana · 31.98 t/ha · MOP (Potash)",
+  "input": {
+   "crop": "Banana",
+   "soil": "Clayey",
+   "temperature": 27,
+   "humidity": 75,
+   "moisture": 65,
+   "rainfall": 1400,
+   "N": 150,
+   "P": 45,
+   "K": 180
+  },
+  "result": {
+   "advice": "Potassium is low. Apply muriate of potash (MOP) before sowing.",
+   "alternatives": [
+    {
+     "name": "MOP (Potash)",
+     "probability": 0.5052083333333333
+    },
+    {
+     "name": "Urea",
+     "probability": 0.2510416666666667
+    },
+    {
+     "name": "DAP",
+     "probability": 0.225
+    }
+   ],
+   "confidence": 0.5052083333333333,
+   "crop": "Banana",
+   "explain": [
+    {
+     "current": "Clayey",
+     "factor": "soil",
+     "gain": 6.106714291552066,
+     "gain_pct": 19.095125681439473,
+     "ideal": "Loamy"
+    },
+    {
+     "current": 75,
+     "factor": "humidity",
+     "gain": 1.5507418738498444,
+     "gain_pct": 4.849025116763359,
+     "ideal": 65
+    },
+    {
+     "current": 180,
+     "factor": "K",
+     "gain": 0.5392312430282331,
+     "gain_pct": 1.6861257732701238,
+     "ideal": 250
+    },
+    {
+     "current": 65,
+     "factor": "moisture",
+     "gain": 0.48682659563963426,
+     "gain_pct": 1.522261331542249,
+     "ideal": 60
+    },
+    {
+     "current": 45,
+     "factor": "P",
+     "gain": 0.06857996726670734,
+     "gain_pct": 0.21444315742729006,
+     "ideal": 60
+    },
+    {
+     "current": 150,
+     "factor": "N",
+     "gain": 0.032254336405671324,
+     "gain_pct": 0.10085629980917069,
+     "ideal": 200
+    },
+    {
+     "current": 27,
+     "factor": "temperature",
+     "gain": 0,
+     "gain_pct": 0,
+     "ideal": 27
+    },
+    {
+     "current": 1400,
+     "factor": "rainfall",
+     "gain": -0.0638802068686779,
+     "gain_pct": -0.19974744526712354,
+     "ideal": 1500
+    }
+   ],
+   "fertilizer": "MOP (Potash)",
+   "note": "Indicative estimate. Confirm with a soil test and your local agriculture officer.",
+   "nutrients": {
+    "current": [
+     150,
+     45,
+     180
+    ],
+    "ideal": [
+     200,
+     60,
+     250
+    ],
+    "labels": [
+     "N",
+     "P",
+     "K"
+    ]
+   },
+   "potential": 42.10162247250595,
+   "unit": "tonnes/hectare",
+   "yield": 31.98048755179346,
+   "yield_high": 34.76122761835838,
+   "yield_low": 29.519952618752367
+  }
+ },
+ {
+  "type": "yield",
+  "hoursAgo": 68,
+  "summary": "Potato · 19.50 t/ha · NPK 17-17-17",
+  "input": {
+   "crop": "Potato",
+   "soil": "Sandy",
+   "temperature": 17,
+   "humidity": 70,
+   "moisture": 60,
+   "rainfall": 600,
+   "N": 80,
+   "P": 40,
+   "K": 60
+  },
+  "result": {
+   "advice": "All three nutrients are low. A balanced NPK complex fits best.",
+   "alternatives": [
+    {
+     "name": "NPK 17-17-17",
+     "probability": 0.78125
+    },
+    {
+     "name": "Urea + DAP",
+     "probability": 0.10208333333333335
+    },
+    {
+     "name": "DAP",
+     "probability": 0.054166666666666675
+    }
+   ],
+   "confidence": 0.78125,
+   "crop": "Potato",
+   "explain": [
+    {
+     "current": 60,
+     "factor": "K",
+     "gain": 0.9656851759363683,
+     "gain_pct": 4.9521326872479285,
+     "ideal": 100
+    },
+    {
+     "current": 40,
+     "factor": "P",
+     "gain": 0.9240147420788318,
+     "gain_pct": 4.738442425928947,
+     "ideal": 80
+    },
+    {
+     "current": 17,
+     "factor": "temperature",
+     "gain": 0.6873655846279547,
+     "gain_pct": 3.5248812600077355,
+     "ideal": 18
+    },
+    {
+     "current": 80,
+     "factor": "N",
+     "gain": 0.5481158711769041,
+     "gain_pct": 2.8107944386974593,
+     "ideal": 120
+    },
+    {
+     "current": 70,
+     "factor": "humidity",
+     "gain": 0.4004511682491021,
+     "gain_pct": 2.0535546877481217,
+     "ideal": 65
+    },
+    {
+     "current": 60,
+     "factor": "moisture",
+     "gain": 0,
+     "gain_pct": 0,
+     "ideal": 60
+    },
+    {
+     "current": 600,
+     "factor": "rainfall",
+     "gain": 0,
+     "gain_pct": 0,
+     "ideal": 600
+    },
+    {
+     "current": "Sandy",
+     "factor": "soil",
+     "gain": 0,
+     "gain_pct": 0,
+     "ideal": "Sandy"
+    }
+   ],
+   "fertilizer": "NPK 17-17-17",
+   "note": "Indicative estimate. Confirm with a soil test and your local agriculture officer.",
+   "nutrients": {
+    "current": [
+     80,
+     40,
+     60
+    ],
+    "ideal": [
+     120,
+     80,
+     100
+    ],
+    "labels": [
+     "N",
+     "P",
+     "K"
+    ]
+   },
+   "potential": 22.24152942219649,
+   "unit": "tonnes/hectare",
+   "yield": 19.50038976990806,
+   "yield_high": 22.528753244361134,
+   "yield_low": 16.22405117779626
+  }
+ },
+ {
+  "type": "yield",
+  "hoursAgo": 81,
+  "summary": "Apple · 13.57 t/ha · MOP (Potash)",
+  "input": {
+   "crop": "Apple",
+   "soil": "Loamy",
+   "temperature": 18,
+   "humidity": 65,
+   "moisture": 55,
+   "rainfall": 1000,
+   "N": 50,
+   "P": 30,
+   "K": 40
+  },
+  "result": {
+   "advice": "Potassium is low. Apply muriate of potash (MOP) before sowing.",
+   "alternatives": [
+    {
+     "name": "MOP (Potash)",
+     "probability": 0.8045634920634921
+    },
+    {
+     "name": "Urea",
+     "probability": 0.18779761904761905
+    },
+    {
+     "name": "DAP",
+     "probability": 0.0076388888888888895
+    }
+   ],
+   "confidence": 0.8045634920634921,
+   "crop": "Apple",
+   "explain": [
+    {
+     "current": 40,
+     "factor": "K",
+     "gain": 0.6437542036717065,
+     "gain_pct": 4.745475639589632,
+     "ideal": 70
+    },
+    {
+     "current": 50,
+     "factor": "N",
+     "gain": 0.24423141857885966,
+     "gain_pct": 1.8003676569068994,
+     "ideal": 70
+    },
+    {
+     "current": 30,
+     "factor": "P",
+     "gain": 0.14108562408868686,
+     "gain_pct": 1.0400217791052995,
+     "ideal": 35
+    },
+    {
+     "current": 1000,
+     "factor": "rainfall",
+     "gain": 0.026762290031854263,
+     "gain_pct": 0.1972799473486041,
+     "ideal": 1100
+    },
+    {
+     "current": 55,
+     "factor": "moisture",
+     "gain": 0.01860805033759405,
+     "gain_pct": 0.13717044342958937,
+     "ideal": 60
+    },
+    {
+     "current": 18,
+     "factor": "temperature",
+     "gain": 0,
+     "gain_pct": 0,
+     "ideal": 18
+    },
+    {
+     "current": 65,
+     "factor": "humidity",
+     "gain": 0,
+     "gain_pct": 0,
+     "ideal": 65
+    },
+    {
+     "current": "Loamy",
+     "factor": "soil",
+     "gain": 0,
+     "gain_pct": 0,
+     "ideal": "Loamy"
+    }
+   ],
+   "fertilizer": "MOP (Potash)",
+   "note": "Indicative estimate. Confirm with a soil test and your local agriculture officer.",
+   "nutrients": {
+    "current": [
+     50,
+     30,
+     40
+    ],
+    "ideal": [
+     70,
+     35,
+     70
+    ],
+    "labels": [
+     "N",
+     "P",
+     "K"
+    ]
+   },
+   "potential": 15.446252101559732,
+   "unit": "tonnes/hectare",
+   "yield": 13.565641308979002,
+   "yield_high": 15.131169465810498,
+   "yield_low": 11.835121884602655
+  }
+ },
+ {
+  "type": "yield",
+  "hoursAgo": 94,
+  "summary": "Cotton · 1.33 t/ha · NPK 17-17-17",
+  "input": {
+   "crop": "Cotton",
+   "soil": "Black",
+   "temperature": 28,
+   "humidity": 50,
+   "moisture": 45,
+   "rainfall": 650,
+   "N": 70,
+   "P": 40,
+   "K": 40
+  },
+  "result": {
+   "advice": "All three nutrients are low. A balanced NPK complex fits best.",
+   "alternatives": [
+    {
+     "name": "NPK 17-17-17",
+     "probability": 0.8125
+    },
+    {
+     "name": "MOP (Potash)",
+     "probability": 0.07083333333333333
+    },
+    {
+     "name": "Urea",
+     "probability": 0.06666666666666667
+    }
+   ],
+   "confidence": 0.8125,
+   "crop": "Cotton",
+   "explain": [
+    {
+     "current": 45,
+     "factor": "moisture",
+     "gain": 0.24229308432809993,
+     "gain_pct": 18.15408821342695,
+     "ideal": 60
+    },
+    {
+     "current": 50,
+     "factor": "humidity",
+     "gain": 0.2047773695189532,
+     "gain_pct": 15.343180102187759,
+     "ideal": 65
+    },
+    {
+     "current": 40,
+     "factor": "P",
+     "gain": 0.04450593720910234,
+     "gain_pct": 3.3346585700365408,
+     "ideal": 60
+    },
+    {
+     "current": 40,
+     "factor": "K",
+     "gain": 0.015179779593119447,
+     "gain_pct": 1.1373624573646524,
+     "ideal": 60
+    },
+    {
+     "current": 28,
+     "factor": "temperature",
+     "gain": 0.011227580824934025,
+     "gain_pct": 0.8412394158275793,
+     "ideal": 27
+    },
+    {
+     "current": 70,
+     "factor": "N",
+     "gain": 0.004244477297089322,
+     "gain_pct": 0.31802234671669133,
+     "ideal": 120
+    },
+    {
+     "current": 650,
+     "factor": "rainfall",
+     "gain": 0.0039955179011952335,
+     "gain_pct": 0.29936877743651114,
+     "ideal": 700
+    },
+    {
+     "current": "Black",
+     "factor": "soil",
+     "gain": 0,
+     "gain_pct": 0,
+     "ideal": "Black"
+    }
+   ],
+   "fertilizer": "NPK 17-17-17",
+   "note": "Indicative estimate. Confirm with a soil test and your local agriculture officer.",
+   "nutrients": {
+    "current": [
+     70,
+     40,
+     40
+    ],
+    "ideal": [
+     120,
+     60,
+     60
+    ],
+    "labels": [
+     "N",
+     "P",
+     "K"
+    ]
+   },
+   "potential": 1.8348153716678701,
+   "unit": "tonnes/hectare",
+   "yield": 1.3346474991175679,
+   "yield_high": 1.5193128986039646,
+   "yield_low": 1.1562556302936515
+  }
+ },
+ {
+  "type": "yield",
+  "hoursAgo": 107,
+  "summary": "Grapes · 15.81 t/ha · Urea",
+  "input": {
+   "crop": "Grapes",
+   "soil": "Sandy",
+   "temperature": 24,
+   "humidity": 60,
+   "moisture": 45,
+   "rainfall": 650,
+   "N": 90,
+   "P": 50,
+   "K": 100
+  },
+  "result": {
+   "advice": "Nitrogen is low. Apply urea in split doses (basal + top dressing).",
+   "alternatives": [
+    {
+     "name": "Urea",
+     "probability": 0.7947008026695526
+    },
+    {
+     "name": "MOP (Potash)",
+     "probability": 0.1330059523809524
+    },
+    {
+     "name": "DAP",
+     "probability": 0.07229324494949493
+    }
+   ],
+   "confidence": 0.7947008026695526,
+   "crop": "Grapes",
+   "explain": [
+    {
+     "current": 45,
+     "factor": "moisture",
+     "gain": 3.355407843327642,
+     "gain_pct": 21.21662577959962,
+     "ideal": 60
+    },
+    {
+     "current": 60,
+     "factor": "humidity",
+     "gain": 0.3469595609356002,
+     "gain_pct": 2.193864802355717,
+     "ideal": 65
+    },
+    {
+     "current": 50,
+     "factor": "P",
+     "gain": 0.2842679596218378,
+     "gain_pct": 1.7974586703134035,
+     "ideal": 60
+    },
+    {
+     "current": 650,
+     "factor": "rainfall",
+     "gain": 0.26067765439164425,
+     "gain_pct": 1.6482944847760699,
+     "ideal": 700
+    },
+    {
+     "current": 90,
+     "factor": "N",
+     "gain": 0.177122489111456,
+     "gain_pct": 1.1199656626248229,
+     "ideal": 120
+    },
+    {
+     "current": 100,
+     "factor": "K",
+     "gain": 0.13226770564999946,
+     "gain_pct": 0.8363437604411214,
+     "ideal": 120
+    },
+    {
+     "current": 24,
+     "factor": "temperature",
+     "gain": 0,
+     "gain_pct": 0,
+     "ideal": 24
+    },
+    {
+     "current": "Sandy",
+     "factor": "soil",
+     "gain": 0,
+     "gain_pct": 0,
+     "ideal": "Sandy"
+    }
+   ],
+   "fertilizer": "Urea",
+   "note": "Indicative estimate. Confirm with a soil test and your local agriculture officer.",
+   "nutrients": {
+    "current": [
+     90,
+     50,
+     100
+    ],
+    "ideal": [
+     120,
+     60,
+     120
+    ],
+    "labels": [
+     "N",
+     "P",
+     "K"
+    ]
+   },
+   "potential": 19.550939692386006,
+   "unit": "tonnes/hectare",
+   "yield": 15.814992818292344,
+   "yield_high": 17.797097047165217,
+   "yield_low": 13.714903850677446
+  }
+ },
+ {
+  "type": "yield",
+  "hoursAgo": 120,
+  "summary": "Tomato · 29.08 t/ha · NPK 17-17-17",
+  "input": {
+   "crop": "Tomato",
+   "soil": "Red",
+   "temperature": 23,
+   "humidity": 68,
+   "moisture": 58,
+   "rainfall": 700,
+   "N": 60,
+   "P": 40,
+   "K": 50
+  },
+  "result": {
+   "advice": "All three nutrients are low. A balanced NPK complex fits best.",
+   "alternatives": [
+    {
+     "name": "NPK 17-17-17",
+     "probability": 0.8875
+    },
+    {
+     "name": "MOP (Potash)",
+     "probability": 0.05458333333333333
+    },
+    {
+     "name": "Urea",
+     "probability": 0.05166666666666666
+    }
+   ],
+   "confidence": 0.8875,
+   "crop": "Tomato",
+   "explain": [
+    {
+     "current": "Red",
+     "factor": "soil",
+     "gain": 3.447939497291191,
+     "gain_pct": 11.854857150719251,
+     "ideal": "Loamy"
+    },
+    {
+     "current": 50,
+     "factor": "K",
+     "gain": 1.340088701525822,
+     "gain_pct": 4.607551883773612,
+     "ideal": 80
+    },
+    {
+     "current": 58,
+     "factor": "moisture",
+     "gain": 0.737691700214345,
+     "gain_pct": 2.536364032542565,
+     "ideal": 60
+    },
+    {
+     "current": 60,
+     "factor": "N",
+     "gain": 0.6014777549656962,
+     "gain_pct": 2.06802725803499,
+     "ideal": 100
+    },
+    {
+     "current": 23,
+     "factor": "temperature",
+     "gain": 0.5888994059918389,
+     "gain_pct": 2.0247798256499023,
+     "ideal": 24
+    },
+    {
+     "current": 40,
+     "factor": "P",
+     "gain": 0.5718742042048461,
+     "gain_pct": 1.966243028439414,
+     "ideal": 60
+    },
+    {
+     "current": 68,
+     "factor": "humidity",
+     "gain": 0.05600420292725872,
+     "gain_pct": 0.19255611244458978,
+     "ideal": 65
+    },
+    {
+     "current": 700,
+     "factor": "rainfall",
+     "gain": 0,
+     "gain_pct": 0,
+     "ideal": 700
+    }
+   ],
+   "fertilizer": "NPK 17-17-17",
+   "note": "Indicative estimate. Confirm with a soil test and your local agriculture officer.",
+   "nutrients": {
+    "current": [
+     60,
+     40,
+     50
+    ],
+    "ideal": [
+     100,
+     60,
+     80
+    ],
+    "labels": [
+     "N",
+     "P",
+     "K"
+    ]
+   },
+   "potential": 34.8897328210741,
+   "unit": "tonnes/hectare",
+   "yield": 29.084614461862156,
+   "yield_high": 34.092449513286674,
+   "yield_low": 25.852740606289455
+  }
+ },
+ {
+  "type": "yield",
+  "hoursAgo": 133,
+  "summary": "Orange · 12.70 t/ha · MOP (Potash)",
+  "input": {
+   "crop": "Orange",
+   "soil": "Loamy",
+   "temperature": 25,
+   "humidity": 60,
+   "moisture": 50,
+   "rainfall": 900,
+   "N": 100,
+   "P": 40,
+   "K": 60
+  },
+  "result": {
+   "advice": "Potassium is low. Apply muriate of potash (MOP) before sowing.",
+   "alternatives": [
+    {
+     "name": "MOP (Potash)",
+     "probability": 0.7698717948717949
+    },
+    {
+     "name": "DAP",
+     "probability": 0.2009615384615385
+    },
+    {
+     "name": "NPK 17-17-17",
+     "probability": 0.0125
+    }
+   ],
+   "confidence": 0.7698717948717949,
+   "crop": "Orange",
+   "explain": [
+    {
+     "current": 50,
+     "factor": "moisture",
+     "gain": 1.3908171950853951,
+     "gain_pct": 10.952833604815224,
+     "ideal": 60
+    },
+    {
+     "current": 40,
+     "factor": "P",
+     "gain": 0.4304539384071493,
+     "gain_pct": 3.3898706304255963,
+     "ideal": 60
+    },
+    {
+     "current": 60,
+     "factor": "K",
+     "gain": 0.37925309027566634,
+     "gain_pct": 2.986658495868175,
+     "ideal": 100
+    },
+    {
+     "current": 100,
+     "factor": "N",
+     "gain": 0.3311004585107291,
+     "gain_pct": 2.6074513899890195,
+     "ideal": 140
+    },
+    {
+     "current": 900,
+     "factor": "rainfall",
+     "gain": 0.0303565841516793,
+     "gain_pct": 0.2390613347309814,
+     "ideal": 1000
+    },
+    {
+     "current": 25,
+     "factor": "temperature",
+     "gain": 0,
+     "gain_pct": 0,
+     "ideal": 25
+    },
+    {
+     "current": "Loamy",
+     "factor": "soil",
+     "gain": 0,
+     "gain_pct": 0,
+     "ideal": "Loamy"
+    },
+    {
+     "current": 60,
+     "factor": "humidity",
+     "gain": -0.021101715366537377,
+     "gain_pct": -0.16617825692877314,
+     "ideal": 65
+    }
+   ],
+   "fertilizer": "MOP (Potash)",
+   "note": "Indicative estimate. Confirm with a soil test and your local agriculture officer.",
+   "nutrients": {
+    "current": [
+     100,
+     40,
+     60
+    ],
+    "ideal": [
+     140,
+     60,
+     100
+    ],
+    "labels": [
+     "N",
+     "P",
+     "K"
+    ]
+   },
+   "potential": 15.847010831285642,
+   "unit": "tonnes/hectare",
+   "yield": 12.698240886942228,
+   "yield_high": 14.74163645996742,
+   "yield_low": 11.109288150216345
+  }
+ },
+ {
+  "type": "yield",
+  "hoursAgo": 146,
+  "summary": "Wheat · 1.67 t/ha · NPK 17-17-17",
+  "input": {
+   "crop": "Wheat",
+   "soil": "Sandy",
+   "temperature": 22,
+   "humidity": 45,
+   "moisture": 35,
+   "rainfall": 400,
+   "N": 50,
+   "P": 30,
+   "K": 20
+  },
+  "result": {
+   "advice": "All three nutrients are low. A balanced NPK complex fits best.",
+   "alternatives": [
+    {
+     "name": "NPK 17-17-17",
+     "probability": 0.9875
+    },
+    {
+     "name": "DAP",
+     "probability": 0.00625
+    },
+    {
+     "name": "Urea + DAP",
+     "probability": 0.00625
+    }
+   ],
+   "confidence": 0.9875,
+   "crop": "Wheat",
+   "explain": [
+    {
+     "current": 35,
+     "factor": "moisture",
+     "gain": 0.40562288861046336,
+     "gain_pct": 24.21631063076598,
+     "ideal": 60
+    },
+    {
+     "current": 45,
+     "factor": "humidity",
+     "gain": 0.17648151969795323,
+     "gain_pct": 10.536218299306881,
+     "ideal": 65
+    },
+    {
+     "current": 22,
+     "factor": "temperature",
+     "gain": 0.13309587112008647,
+     "gain_pct": 7.946028316492954,
+     "ideal": 18
+    },
+    {
+     "current": 50,
+     "factor": "N",
+     "gain": 0.10033677702406574,
+     "gain_pct": 5.990259988602627,
+     "ideal": 120
+    },
+    {
+     "current": 400,
+     "factor": "rainfall",
+     "gain": 0.09976598746164922,
+     "gain_pct": 5.956182973383815,
+     "ideal": 600
+    },
+    {
+     "current": 20,
+     "factor": "K",
+     "gain": 0.09643936452408153,
+     "gain_pct": 5.7575784649362305,
+     "ideal": 40
+    },
+    {
+     "current": 30,
+     "factor": "P",
+     "gain": 0.08822597820308054,
+     "gain_pct": 5.267226662647149,
+     "ideal": 60
+    },
+    {
+     "current": "Sandy",
+     "factor": "soil",
+     "gain": 0.015242410663711459,
+     "gain_pct": 0.909995371954005,
+     "ideal": "Loamy"
+    }
+   ],
+   "fertilizer": "NPK 17-17-17",
+   "note": "Indicative estimate. Confirm with a soil test and your local agriculture officer.",
+   "nutrients": {
+    "current": [
+     50,
+     30,
+     20
+    ],
+    "ideal": [
+     120,
+     60,
+     40
+    ],
+    "labels": [
+     "N",
+     "P",
+     "K"
+    ]
+   },
+   "potential": 3.5726419383697734,
+   "unit": "tonnes/hectare",
+   "yield": 1.6749987014749206,
+   "yield_high": 2.008585335003488,
+   "yield_low": 1.425743410240684
+  }
+ },
+ {
+  "type": "price",
+  "hoursAgo": 8,
+  "summary": "Wheat · Madhya Pradesh · Rs 2431/q",
+  "input": {
+   "crop": "Wheat",
+   "state": "Madhya Pradesh",
+   "season": "Rabi",
+   "month": 12,
+   "year": 2026
+  },
+  "result": {
+   "change_pct": -6.581653640477169,
+   "crop": "Wheat",
+   "labels": [
+    "Sep 2026",
+    "Oct 2026",
+    "Nov 2026",
+    "Dec 2026",
+    "Jan 2027",
+    "Feb 2027",
+    "Mar 2027",
+    "Apr 2027",
+    "May 2027",
+    "Jun 2027",
+    "Jul 2027",
+    "Aug 2027"
+   ],
+   "note": "Illustrative seasonal forecast, not live market data.",
+   "price": 2431,
+   "prices": [
+    2525,
+    2580,
+    2545,
+    2431,
+    2271,
+    2109,
+    1991,
+    1953,
+    2007,
+    2142,
+    2325,
+    2509
+   ],
+   "selected_index": 3,
+   "state": "Madhya Pradesh",
+   "trend": "falling",
+   "unit": "Rs/quintal"
+  }
+ },
+ {
+  "type": "price",
+  "hoursAgo": 37,
+  "summary": "Mango · Uttar Pradesh · Rs 6877/q",
+  "input": {
+   "crop": "Mango",
+   "state": "Uttar Pradesh",
+   "season": "Zaid",
+   "month": 12,
+   "year": 2026
+  },
+  "result": {
+   "change_pct": -4.478697106296351,
+   "crop": "Mango",
+   "labels": [
+    "Sep 2026",
+    "Oct 2026",
+    "Nov 2026",
+    "Dec 2026",
+    "Jan 2027",
+    "Feb 2027",
+    "Mar 2027",
+    "Apr 2027",
+    "May 2027",
+    "Jun 2027",
+    "Jul 2027",
+    "Aug 2027"
+   ],
+   "note": "Illustrative seasonal forecast, not live market data.",
+   "price": 6877,
+   "prices": [
+    6465,
+    6823,
+    6972,
+    6877,
+    6569,
+    6135,
+    5698,
+    5380,
+    5277,
+    5423,
+    5787,
+    6281
+   ],
+   "selected_index": 3,
+   "state": "Uttar Pradesh",
+   "trend": "falling",
+   "unit": "Rs/quintal"
+  }
+ },
+ {
+  "type": "price",
+  "hoursAgo": 66,
+  "summary": "Rice · Chhattisgarh · Rs 1969/q",
+  "input": {
+   "crop": "Rice",
+   "state": "Chhattisgarh",
+   "season": "Kharif",
+   "month": 12,
+   "year": 2026
+  },
+  "result": {
+   "change_pct": 6.754697816150331,
+   "crop": "Rice",
+   "labels": [
+    "Sep 2026",
+    "Oct 2026",
+    "Nov 2026",
+    "Dec 2026",
+    "Jan 2027",
+    "Feb 2027",
+    "Mar 2027",
+    "Apr 2027",
+    "May 2027",
+    "Jun 2027",
+    "Jul 2027",
+    "Aug 2027"
+   ],
+   "note": "Illustrative seasonal forecast, not live market data.",
+   "price": 1969,
+   "prices": [
+    2068,
+    1954,
+    1916,
+    1969,
+    2102,
+    2281,
+    2462,
+    2598,
+    2655,
+    2618,
+    2501,
+    2335
+   ],
+   "selected_index": 3,
+   "state": "Chhattisgarh",
+   "trend": "rising",
+   "unit": "Rs/quintal"
+  }
+ },
+ {
+  "type": "price",
+  "hoursAgo": 95,
+  "summary": "Banana · Maharashtra · Rs 2495/q",
+  "input": {
+   "crop": "Banana",
+   "state": "Maharashtra",
+   "season": "Kharif",
+   "month": 12,
+   "year": 2026
+  },
+  "result": {
+   "change_pct": 5.531062124248496,
+   "crop": "Banana",
+   "labels": [
+    "Sep 2026",
+    "Oct 2026",
+    "Nov 2026",
+    "Dec 2026",
+    "Jan 2027",
+    "Feb 2027",
+    "Mar 2027",
+    "Apr 2027",
+    "May 2027",
+    "Jun 2027",
+    "Jul 2027",
+    "Aug 2027"
+   ],
+   "note": "Illustrative seasonal forecast, not live market data.",
+   "price": 2495,
+   "prices": [
+    1995,
+    2130,
+    2312,
+    2495,
+    2633,
+    2691,
+    2654,
+    2535,
+    2367,
+    2198,
+    2076,
+    2036
+   ],
+   "selected_index": 3,
+   "state": "Maharashtra",
+   "trend": "rising",
+   "unit": "Rs/quintal"
+  }
+ },
+ {
+  "type": "price",
+  "hoursAgo": 124,
+  "summary": "Tomato · Gujarat · Rs 2597/q",
+  "input": {
+   "crop": "Tomato",
+   "state": "Gujarat",
+   "season": "Zaid",
+   "month": 12,
+   "year": 2026
+  },
+  "result": {
+   "change_pct": 2.194840200231036,
+   "crop": "Tomato",
+   "labels": [
+    "Sep 2026",
+    "Oct 2026",
+    "Nov 2026",
+    "Dec 2026",
+    "Jan 2027",
+    "Feb 2027",
+    "Mar 2027",
+    "Apr 2027",
+    "May 2027",
+    "Jun 2027",
+    "Jul 2027",
+    "Aug 2027"
+   ],
+   "note": "Illustrative seasonal forecast, not live market data.",
+   "price": 2597,
+   "prices": [
+    2101,
+    2280,
+    2461,
+    2597,
+    2654,
+    2618,
+    2501,
+    2335,
+    2169,
+    2048,
+    2008,
+    2064
+   ],
+   "selected_index": 3,
+   "state": "Gujarat",
+   "trend": "rising",
+   "unit": "Rs/quintal"
+  }
+ },
+ {
+  "type": "advisor",
+  "hoursAgo": 6,
+  "summary": "Grapes · Rs 1020926/ha",
+  "input": {
+   "soil": "Loamy",
+   "temperature": 26,
+   "humidity": 65,
+   "moisture": 55,
+   "rainfall": 900,
+   "N": 90,
+   "P": 45,
+   "K": 60,
+   "state": "Madhya Pradesh"
+  },
+  "result": {
+   "month": 12,
+   "note": "Revenue = predicted yield x estimated price, before costs. Illustrative.",
+   "results": [
+    {
+     "crop": "Grapes",
+     "fertilizer": "MOP (Potash)",
+     "fit": 0.7441405488322426,
+     "fruit": true,
+     "income": 1020926,
+     "price": 5965,
+     "season": "Rabi",
+     "yield": 17.11523262314158,
+     "yield_high": 19.23661941676012,
+     "yield_low": 14.720501270674589
+    },
+    {
+     "crop": "Apple",
+     "fertilizer": "Organic Compost",
+     "fit": 0.5400988684028076,
+     "fruit": true,
+     "income": 833614,
+     "price": 8948,
+     "season": "Kharif",
+     "yield": 9.316705479948432,
+     "yield_high": 10.782808822245313,
+     "yield_low": 8.097888820504197
+    },
+    {
+     "crop": "Tomato",
+     "fertilizer": "DAP",
+     "fit": 0.780684377343686,
+     "fruit": false,
+     "income": 776544,
+     "price": 2471,
+     "season": "Zaid",
+     "yield": 31.422546188083363,
+     "yield_high": 34.54680707473101,
+     "yield_low": 28.22182919442388
+    },
+    {
+     "crop": "Banana",
+     "fertilizer": "MOP (Potash)",
+     "fit": 0.6307539723156055,
+     "fruit": true,
+     "income": 682196,
+     "price": 2351,
+     "season": "Kharif",
+     "yield": 29.01468272651785,
+     "yield_high": 33.78081854147701,
+     "yield_low": 23.079046883967354
+    },
+    {
+     "crop": "Mango",
+     "fertilizer": "MOP (Potash)",
+     "fit": 0.8189910406150795,
+     "fruit": true,
+     "income": 634790,
+     "price": 6740,
+     "season": "Zaid",
+     "yield": 9.418396967073415,
+     "yield_high": 10.120653811968412,
+     "yield_low": 8.541496864857908
+    },
+    {
+     "crop": "Papaya",
+     "fertilizer": "NPK 17-17-17",
+     "fit": 0.6390424189164946,
+     "fruit": true,
+     "income": 621022,
+     "price": 1690,
+     "season": "Rabi",
+     "yield": 36.744939087698434,
+     "yield_high": 44.04372012381012,
+     "yield_low": 30.277181842242506
+    },
+    {
+     "crop": "Pomegranate",
+     "fertilizer": "Organic Compost",
+     "fit": 0.6118257569146598,
+     "fruit": true,
+     "income": 584285,
+     "price": 6920,
+     "season": "Kharif",
+     "yield": 8.443195445422305,
+     "yield_high": 9.90540935802868,
+     "yield_low": 7.220739614232085
+    },
+    {
+     "crop": "Orange",
+     "fertilizer": "MOP (Potash)",
+     "fit": 0.7962867557524718,
+     "fruit": true,
+     "income": 534686,
+     "price": 3893,
+     "season": "Rabi",
+     "yield": 13.735946536730138,
+     "yield_high": 15.131169465810498,
+     "yield_low": 12.1218125550577
+    },
+    {
+     "crop": "Guava",
+     "fertilizer": "Organic Compost",
+     "fit": 0.8350222099452317,
+     "fruit": true,
+     "income": 498396,
+     "price": 2595,
+     "season": "Rabi",
+     "yield": 19.20551082874033,
+     "yield_high": 21.31476720276833,
+     "yield_low": 16.836833977015438
+    },
+    {
+     "crop": "Potato",
+     "fertilizer": "DAP",
+     "fit": 0.4131895059565433,
+     "fruit": false,
+     "income": 187069,
+     "price": 1790,
+     "season": "Rabi",
+     "yield": 10.453694500700545,
+     "yield_high": 12.532666540754928,
+     "yield_low": 8.165751541589147
+    },
+    {
+     "crop": "Sugarcane",
+     "fertilizer": "Urea",
+     "fit": 0.6923104293715568,
+     "fruit": false,
+     "income": 174252,
+     "price": 313,
+     "season": "Rabi",
+     "yield": 55.73098956441032,
+     "yield_high": 63.09034202850583,
+     "yield_low": 48.09924909639543
+    },
+    {
+     "crop": "Cotton",
+     "fertilizer": "Urea",
+     "fit": 0.7954257166132613,
+     "fruit": false,
+     "income": 110778,
+     "price": 6055,
+     "season": "Kharif",
+     "yield": 1.8294791482105008,
+     "yield_high": 2.0344801895423186,
+     "yield_low": 1.6413325538626238
+    },
+    {
+     "crop": "Maize",
+     "fertilizer": "Urea",
+     "fit": 0.789630083155145,
+     "fruit": false,
+     "income": 87265,
+     "price": 1922,
+     "season": "Kharif",
+     "yield": 4.540372978142084,
+     "yield_high": 5.07969584537479,
+     "yield_low": 4.010273550863175
+    },
+    {
+     "crop": "Rice",
+     "fertilizer": "Organic Compost",
+     "fit": 0.7740292375863164,
+     "fruit": false,
+     "income": 79694,
+     "price": 1990,
+     "season": "Kharif",
+     "yield": 4.005601304509187,
+     "yield_high": 4.541087541079064,
+     "yield_low": 3.4885309640491915
+    },
+    {
+     "crop": "Wheat",
+     "fertilizer": "Urea",
+     "fit": 0.4170470415689791,
+     "fruit": false,
+     "income": 40813,
+     "price": 2431,
+     "season": "Rabi",
+     "yield": 1.6786143423151407,
+     "yield_high": 1.925241668661478,
+     "yield_low": 1.2862653909345825
+    }
+   ],
+   "state": "Madhya Pradesh",
+   "unit_income": "Rs/hectare",
+   "year": 2026
+  }
+ },
+ {
+  "type": "advisor",
+  "hoursAgo": 58,
+  "summary": "Banana · Rs 623519/ha",
+  "input": {
+   "soil": "Red",
+   "temperature": 29,
+   "humidity": 70,
+   "moisture": 50,
+   "rainfall": 1100,
+   "N": 70,
+   "P": 35,
+   "K": 80,
+   "state": "Maharashtra"
+  },
+  "result": {
+   "month": 12,
+   "note": "Revenue = predicted yield x estimated price, before costs. Illustrative.",
+   "results": [
+    {
+     "crop": "Banana",
+     "fertilizer": "NPK 17-17-17",
+     "fit": 0.543241827938412,
+     "fruit": true,
+     "income": 623519,
+     "price": 2495,
+     "season": "Kharif",
+     "yield": 24.989124085166953,
+     "yield_high": 28.447655653931875,
+     "yield_low": 21.87324991137514
+    },
+    {
+     "crop": "Grapes",
+     "fertilizer": "NPK 17-17-17",
+     "fit": 0.42214907782457345,
+     "fruit": true,
+     "income": 614628,
+     "price": 6330,
+     "season": "Rabi",
+     "yield": 9.70942878996519,
+     "yield_high": 11.184641951478877,
+     "yield_low": 8.447606992535814
+    },
+    {
+     "crop": "Papaya",
+     "fertilizer": "NPK 17-17-17",
+     "fit": 0.5703490336265149,
+     "fruit": true,
+     "income": 588200,
+     "price": 1794,
+     "season": "Rabi",
+     "yield": 32.7950694335246,
+     "yield_high": 38.16384979318666,
+     "yield_low": 27.973598989328146
+    },
+    {
+     "crop": "Mango",
+     "fertilizer": "Urea",
+     "fit": 0.7020608794790598,
+     "fruit": true,
+     "income": 577475,
+     "price": 7153,
+     "season": "Zaid",
+     "yield": 8.073700114009188,
+     "yield_high": 9.662228162131274,
+     "yield_low": 6.960709092966804
+    },
+    {
+     "crop": "Apple",
+     "fertilizer": "Organic Compost",
+     "fit": 0.3513927741552881,
+     "fruit": true,
+     "income": 575562,
+     "price": 9495,
+     "season": "Kharif",
+     "yield": 6.06152535417872,
+     "yield_high": 7.254367229883029,
+     "yield_low": 5.098379732659714
+    },
+    {
+     "crop": "Tomato",
+     "fertilizer": "Urea + DAP",
+     "fit": 0.43185045830464946,
+     "fruit": false,
+     "income": 455859,
+     "price": 2623,
+     "season": "Zaid",
+     "yield": 17.38198094676214,
+     "yield_high": 19.573123415088034,
+     "yield_low": 15.412855575672491
+    },
+    {
+     "crop": "Guava",
+     "fertilizer": "Urea",
+     "fit": 0.6698150984652035,
+     "fruit": true,
+     "income": 424267,
+     "price": 2754,
+     "season": "Rabi",
+     "yield": 15.405747264699679,
+     "yield_high": 18.24225939322335,
+     "yield_low": 12.83761161476569
+    },
+    {
+     "crop": "Orange",
+     "fertilizer": "Urea + DAP",
+     "fit": 0.5923628344682527,
+     "fruit": true,
+     "income": 422109,
+     "price": 4131,
+     "season": "Rabi",
+     "yield": 10.218258894577358,
+     "yield_high": 11.698074202188707,
+     "yield_low": 8.86507136410178
+    },
+    {
+     "crop": "Pomegranate",
+     "fertilizer": "Urea",
+     "fit": 0.3261268591223788,
+     "fruit": true,
+     "income": 330514,
+     "price": 7344,
+     "season": "Kharif",
+     "yield": 4.500550655888827,
+     "yield_high": 5.351619836122326,
+     "yield_low": 3.31482052541653
+    },
+    {
+     "crop": "Sugarcane",
+     "fertilizer": "Urea + DAP",
+     "fit": 0.5983986929490154,
+     "fruit": false,
+     "income": 159836,
+     "price": 332,
+     "season": "Rabi",
+     "yield": 48.171094782395734,
+     "yield_high": 55.07486813659135,
+     "yield_low": 42.9329875413568
+    },
+    {
+     "crop": "Potato",
+     "fertilizer": "Urea + DAP",
+     "fit": 0.2160462295422771,
+     "fruit": false,
+     "income": 103802,
+     "price": 1899,
+     "season": "Rabi",
+     "yield": 5.46596960741961,
+     "yield_high": 7.375919268927468,
+     "yield_low": 4.083921700852483
+    },
+    {
+     "crop": "Rice",
+     "fertilizer": "Organic Compost",
+     "fit": 0.6425296531283685,
+     "fruit": false,
+     "income": 70205,
+     "price": 2111,
+     "season": "Kharif",
+     "yield": 3.325090954939307,
+     "yield_high": 3.831534223756412,
+     "yield_low": 2.886848464341274
+    },
+    {
+     "crop": "Cotton",
+     "fertilizer": "Urea + DAP",
+     "fit": 0.45887475641244135,
+     "fruit": false,
+     "income": 67820,
+     "price": 6426,
+     "season": "Kharif",
+     "yield": 1.055411939748615,
+     "yield_high": 1.1868983204065504,
+     "yield_low": 0.9467912163171163
+    },
+    {
+     "crop": "Maize",
+     "fertilizer": "Urea + DAP",
+     "fit": 0.5021707848229063,
+     "fruit": false,
+     "income": 58895,
+     "price": 2040,
+     "season": "Kharif",
+     "yield": 2.887482012731711,
+     "yield_high": 3.347251524364674,
+     "yield_low": 2.5343160888706553
+    },
+    {
+     "crop": "Wheat",
+     "fertilizer": "Urea + DAP",
+     "fit": 0.21857274813438943,
+     "fruit": false,
+     "income": 22700,
+     "price": 2580,
+     "season": "Rabi",
+     "yield": 0.8797553112409173,
+     "yield_high": 1.1924592954455335,
+     "yield_low": 0.6497148160447132
+    }
+   ],
+   "state": "Maharashtra",
+   "unit_income": "Rs/hectare",
+   "year": 2026
+  }
+ },
+ {
+  "type": "disease",
+  "hoursAgo": 14,
+  "summary": "Early Blight · 62%",
+  "input": {},
+  "result": {
+   "disease": "Early Blight",
+   "confidence": 0.62,
+   "mode": "sample record",
+   "note": "Sample record (not from an uploaded image).",
+   "description": "",
+   "treatment": [],
+   "top": [
+    {
+     "name": "Early Blight",
+     "probability": 0.62
+    }
+   ]
+  }
+ },
+ {
+  "type": "disease",
+  "hoursAgo": 51,
+  "summary": "Healthy · 81%",
+  "input": {},
+  "result": {
+   "disease": "Healthy",
+   "confidence": 0.81,
+   "mode": "sample record",
+   "note": "Sample record (not from an uploaded image).",
+   "description": "",
+   "treatment": [],
+   "top": [
+    {
+     "name": "Healthy",
+     "probability": 0.81
+    }
+   ]
+  }
+ },
+ {
+  "type": "disease",
+  "hoursAgo": 88,
+  "summary": "Powdery Mildew · 57%",
+  "input": {},
+  "result": {
+   "disease": "Powdery Mildew",
+   "confidence": 0.57,
+   "mode": "sample record",
+   "note": "Sample record (not from an uploaded image).",
+   "description": "",
+   "treatment": [],
+   "top": [
+    {
+     "name": "Powdery Mildew",
+     "probability": 0.57
+    }
+   ]
+  }
+ }
+]

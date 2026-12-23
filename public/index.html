@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fasal Fiesta · Smart Agriculture Dashboard</title>
+<meta name="description" content="AI smart agriculture dashboard: crop and fruit yield prediction, fertilizer advice, leaf disease detection and price forecasts. English and Hindi.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>(function(){try{var th=localStorage.getItem('ff_theme')||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');document.documentElement.dataset.theme=th}catch(e){}})();
+window.addEventListener('error',function(e){var b=document.getElementById('crash');if(b){b.hidden=false;b.textContent='Something went wrong loading the app: '+e.message+' (press F12 and check the Console)'}});</script>
+</head>
+<body>
+<div class="bg"></div>
+<div id="crash" hidden style="position:fixed;top:0;left:0;right:0;z-index:99;background:#b3261e;color:#fff;padding:10px 16px;font:14px sans-serif"></div>
+<noscript><p style="padding:20px;color:#fff">Please enable JavaScript to use Fasal Fiesta.</p></noscript>
+<div id="auth" class="auth" hidden></div>
+<div class="app" id="app" hidden>
+  <aside class="side">
+    <div class="logo"><span data-i="leaf" data-s="24"></span>Fasal Fiesta<em>.</em></div>
+    <p class="grp" data-t="grp_tools"></p>
+    <nav class="nav">
+      <a href="#/dashboard" data-r="dashboard"><span data-i="home"></span><span data-t="nav_dashboard"></span></a>
+      <a href="#/advisor" data-r="advisor"><span data-i="compass"></span><span data-t="nav_advisor"></span><b class="newb" data-t="new"></b></a>
+      <a href="#/yield" data-r="yield"><span data-i="sprout"></span><span data-t="nav_yield"></span></a>
+      <a href="#/disease" data-r="disease"><span data-i="scan"></span><span data-t="nav_disease"></span></a>
+      <a href="#/price" data-r="price"><span data-i="trend"></span><span data-t="nav_price"></span></a>
+    </nav>
+    <p class="grp" data-t="grp_insights"></p>
+    <nav class="nav">
+      <a href="#/history" data-r="history"><span data-i="clock"></span><span data-t="nav_history"></span><b class="badge" id="hbadge"></b></a>
+    </nav>
+    <div class="eng" id="eng"><span class="dot"></span><div><b data-t="eng_title"></b><small id="engtxt">…</small></div></div>
+  </aside>
+
+  <main class="main">
+    <header class="top">
+      <div><p class="hi" id="hi"></p><h1 id="title"></h1></div>
+      <div class="ctls"></div>
+    </header>
+    <div id="view"></div>
+    <footer class="foot"><button class="linkbtn" id="aboutbtn" data-t="about"></button><span>·</span><span>C++17 · Node.js · SQLite</span></footer>
+  </main>
+
+  <aside class="right">
+    <div class="bar">
+      <label class="search"><span data-i="search" data-s="16"></span><input id="rsearch" data-tp="search_ph" autocomplete="off"></label>
+      <a class="iconbtn" href="#/history" id="bell"><span data-i="bell" data-s="17"></span><b class="badge" id="bbadge" hidden></b></a>
+      <div class="avwrap"><button class="avatar" id="avatar" aria-label="Account"></button><div class="menu" id="menu" hidden></div></div>
+    </div>
+    <section class="card pricecard">
+      <p class="mu c" id="rlabel"></p>
+      <h2 id="rprice" class="bigp">–</h2>
+      <p class="c"><span class="pill" id="rtrend">…</span></p>
+      <label class="selwrap"><select id="rcrop" aria-label="Crop"></select></label>
+      <div class="chartbox"><canvas id="rchart"></canvas></div>
+      <div class="months" id="rmonths"></div>
+      <div class="season" id="rseason"></div>
+    </section>
+    <a class="card scan" href="#/disease">
+      <div><h3 data-t="scan_title"></h3><p data-t="scan_sub"></p></div>
+      <span class="arrow" data-i="arrow" data-s="18"></span>
+    </a>
+  </aside>
+</div>
+<div id="toast"></div>
+<script src="chart.umd.js"></script>
+<script src="i18n.js"></script>
+<script src="i18n_extra.js"></script>
+<script src="voice.js"></script>
+<script src="weather.js"></script>
+<script src="ui.js"></script>
+<script src="advisor.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
